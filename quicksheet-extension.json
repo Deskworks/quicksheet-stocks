@@ -1,0 +1,9 @@
+{
+  "name": "quicksheet-stocks",
+  "prefix": "stocks",
+  "version": "1.0.0",
+  "description": "Live stock and crypto ticker. Usage: stocks: AAPL or stocks: AAPL, MSFT, BTC-USD",
+  "author": "Deskworks",
+  "entry": "quicksheet-stocks",
+  "language": "dotnet"
+}
